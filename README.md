@@ -218,3 +218,11 @@ No se conoce su óptimo: el gap se mide contra la mejor solución hallada por cu
 - QAOA: Farhi, Goldstone, Gutmann (2014), arXiv:1411.4028.
 - CVaR-QAOA: Barkoutsos et al., *Quantum* 4, 256 (2020).
 - Qiskit: https://www.ibm.com/quantum/qiskit
+
+## Licencia
+
+Distribuido bajo la licencia MIT. Ver [LICENSE](LICENSE).
+
+Si usas este proyecto, por favor da crédito al equipo **Quantum Sumaq Kawsay**
+(Leandro Igor Estrada Santos, Luis Esteban Vega Benitez, Rafael Fernando Zaferson Ortiz
+y Victor Javier Aragón Lobon) y enlaza a https://github.com/LeandroES/Quantum-Sumaq-Kawsay.
